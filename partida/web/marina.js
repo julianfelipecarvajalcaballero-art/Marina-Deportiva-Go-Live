@@ -50,3 +50,15 @@ form.addEventListener("submit", async (evento) => {
 });
 
 cargar();
+
+async function mostrarVersion() {
+  const version = document.querySelector("#version");
+  try {
+    const respuesta = await fetch("/api/version", {cache: "no-store"});
+    if (!respuesta.ok) throw new Error();
+    version.textContent = (await respuesta.json()).version;
+  } catch {
+    version.textContent = "No disponible";
+  }
+}
+mostrarVersion();

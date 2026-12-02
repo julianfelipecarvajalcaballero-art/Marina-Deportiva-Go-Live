@@ -1,29 +1,31 @@
 <!doctype html>
 <html lang="es">
 <head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Marina Deportiva</title>
-  <link rel="stylesheet" href="/marina.css"><script src="/marina.js" defer></script>
+  <link rel="stylesheet" href="/marina.css">
+  <script src="/marina.js" defer></script>
 </head>
 <body>
-  <header><div class="marca">Marina Deportiva</div></header>
   <main>
-    <h1>Embarcaciones</h1>
-    <section aria-labelledby="alta">
-      <h2 id="alta">Registrar embarcación</h2>
-      <form id="registro">
-        <label>Nombre de la embarcación<input name="nombre" placeholder="Brisa del Sur" maxlength="80" required></label>
-        <label>Titular<input name="titular" placeholder="Club Gaviota" maxlength="80" required></label>
-        <label>Amarre<input name="amarre" placeholder="A-12" maxlength="10" required></label>
-        <label>Servicio<input name="servicio" placeholder="Mantenimiento" list="servicios" maxlength="40" required></label>
-        <datalist id="servicios"><option>Mantenimiento</option><option>Limpieza</option><option>Combustible</option><option>Electricidad</option><option>Agua</option><option>Reparación</option></datalist>
-        <button>Registrar embarcación</button>
-      </form>
+    <h1>Marina Deportiva</h1>
+    <p>Versión desplegada: <strong id="version">…</strong></p>
+    <form id="registro">
+      <input name="nombre" placeholder="Nombre de la embarcación" aria-label="Nombre de la embarcación" maxlength="80" required>
+      <input name="titular" placeholder="Titular" aria-label="Titular" maxlength="80" required>
+      <input name="amarre" placeholder="Amarre" aria-label="Amarre" maxlength="10" required>
+      <input name="servicio" placeholder="Servicio" aria-label="Servicio" maxlength="40" required>
+      <button type="submit">Agregar embarcación</button>
       <p id="aviso" role="status"></p>
-    </section>
-    <section aria-labelledby="flota"><h2 id="flota">Embarcaciones registradas</h2>
-      <p id="estado" role="status">Consultando la marina…</p>
-      <div class="tabla"><table><thead><tr><th>Embarcación</th><th>Titular</th><th>Amarre</th><th>Servicio</th></tr></thead><tbody></tbody></table></div>
-    </section>
+    </form>
+    <p id="estado" role="status">Consultando la marina…</p>
+    <div class="tabla">
+      <table aria-label="Embarcaciones registradas">
+        <thead><tr><th>Embarcación</th><th>Titular</th><th>Amarre</th><th>Servicio</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
   </main>
-</body></html>
+</body>
+</html>
