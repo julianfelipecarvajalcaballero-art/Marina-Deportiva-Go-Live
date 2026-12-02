@@ -20,14 +20,18 @@ La carpeta `partida/` conserva la configuración final, la migración SQL, el ma
 
 ## Comprobar el sello
 
-Desde la raíz de este repositorio, con Bash y Git:
+La última línea del informe contiene el sello que generó el curso. El verificador vuelve a calcular una huella del contenido y la compara con esa línea. Así el instructor puede comprobar que el archivo entregado conserva el contenido con el que se generó.
+
+Desde la raíz del repositorio, en una terminal Bash de Linux o WSL, ejecuta:
 
 ```bash
-git clone https://github.com/ergrato-dev/bc-implantacion.git curso
-git -C curso checkout 8be7ef1aa1bb0509101f561be8736b59066b53ab
 bash curso/bootcamp/reto-final/reto sello informe-marina-deportiva.md
 ```
 
-Para generar otra partida, seguir las instrucciones del curso y ejecutar `./reto iniciar "Marina Deportiva"` en un entorno independiente. El generador crea las credenciales y el estado de esa partida. Para consultar esta entrega basta con abrir el informe y las evidencias.
+El resultado esperado es «Sello válido». La comprobación funciona sin Docker y sin descargar otro repositorio.
+
+## Material oficial del reto
+
+La carpeta `curso/` incluye los [enunciados de las nueve misiones](curso/bootcamp/reto-final/misiones/), la [plantilla](curso/bootcamp/reto-final/plantilla/), la [rúbrica](curso/bootcamp/reto-final/rubrica-evaluacion.md), la [presentación](curso/bootcamp/reto-final/presentacion.html), el [marcador](curso/bootcamp/reto-final/marcador/) y la [aplicación de referencia](curso/referencia/). Corresponden a la versión del curso utilizada en la partida. La implementación y las evidencias de Marina Deportiva están en [partida/](partida/).
 
 Material del curso utilizado bajo su [licencia MIT](LICENCIA-bootcamp.txt). [Reto original](https://github.com/ergrato-dev/bc-implantacion/tree/8be7ef1aa1bb0509101f561be8736b59066b53ab/bootcamp/reto-final)
