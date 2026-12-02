@@ -1,0 +1,35 @@
+
+  ✅ 1. Reconocimiento
+  ✅ 2. Datos del dominio
+  ✅ 3. Liberación
+  ✅ 4. Dominio y proxy
+  ✅ 5. Configuración y pruebas
+  🎉 6. Seguridad y respaldo — ¡superada! +100 XP  🔐 Guardián de secretos
+  ⬜ 7. Despliegue con rollback — el registro localhost:9361 debe tener marina-deportiva:1.0.0 y marina-deportiva:1.0.1
+  ⬜ 8. Mantenimiento — la app debe rotar logs con max-size 5m y max-file 5 (tiene: nada)
+  ⬜ 9. Jefe final — aún no invocas al jefe: ./reto jefe
+
+  ╔═══════════════ OPERACIÓN GO-LIVE ═══════════════╗
+    Dominio: Marina Deportiva (marina-deportiva)
+    Nivel:   Administrador   XP: 600
+    ████████████████░░░░░░░░░░░░░░ → siguiente nivel a 800 XP
+  ╚══════════════════════════════════════════════════╝
+   ✅ 1. Reconocimiento             S1     pistas: 0
+   ✅ 2. Datos del dominio          S2     pistas: 0
+   ✅ 3. Liberación                S4     pistas: 0
+   ✅ 4. Dominio y proxy            S3     pistas: 0
+   ✅ 5. Configuración y pruebas   S5     pistas: 0
+   ✅ 6. Seguridad y respaldo       S6     pistas: 0
+   ⬜ 7. Despliegue con rollback    S7     pistas: 0
+   ⬜ 8. Mantenimiento              S8     pistas: 0
+   ⬜ 9. Jefe final                 S1-S8  pistas: 0
+
+   🏅 🛰️ Explorador
+   🏅 🧬 Arquitecto de datos
+   🏅 📦 Liberador
+   🏅 🌐 Domador de DNS
+   🏅 🩺 Médico de guardia
+   🏅 🔐 Guardián de secretos
+   🏅 🎯 Francotirador (3 misiones sin pistas)
+   Marcador web: http://marcador.localhost:8361
+

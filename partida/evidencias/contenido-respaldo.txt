@@ -1,0 +1,37 @@
+;
+; Archive created at 2026-12-02 17:42:20 UTC
+;     dbname: marina_deportiva
+;     TOC Entries: 26
+;     Compression: gzip
+;     Dump Version: 1.16-0
+;     Format: CUSTOM
+;     Integer: 4 bytes
+;     Offset: 8 bytes
+;     Dumped from database version: 17.12
+;     Dumped by pg_dump version: 17.12
+;
+;
+; Selected TOC Entries:
+;
+221; 1259 16419 TABLE public embarcaciones marina_deportiva_app
+3485; 0 0 ACL public TABLE embarcaciones marina_deportiva_app
+220; 1259 16418 SEQUENCE public embarcaciones_id_seq marina_deportiva_app
+3486; 0 0 ACL public SEQUENCE embarcaciones_id_seq marina_deportiva_app
+219; 1259 16410 TABLE public libros marina_deportiva_app
+3487; 0 0 ACL public TABLE libros marina_deportiva_app
+218; 1259 16409 SEQUENCE public libros_id_seq marina_deportiva_app
+3488; 0 0 SEQUENCE OWNED BY public libros_id_seq marina_deportiva_app
+3489; 0 0 ACL public SEQUENCE libros_id_seq marina_deportiva_app
+217; 1259 16401 TABLE public schema_migrations marina_deportiva_app
+3490; 0 0 ACL public TABLE schema_migrations marina_deportiva_app
+3318; 2604 16413 DEFAULT public libros id marina_deportiva_app
+3478; 0 16419 TABLE DATA public embarcaciones marina_deportiva_app
+3476; 0 16410 TABLE DATA public libros marina_deportiva_app
+3474; 0 16401 TABLE DATA public schema_migrations marina_deportiva_app
+3491; 0 0 SEQUENCE SET public embarcaciones_id_seq marina_deportiva_app
+3492; 0 0 SEQUENCE SET public libros_id_seq marina_deportiva_app
+3326; 2606 16427 CONSTRAINT public embarcaciones embarcaciones_amarre_key marina_deportiva_app
+3328; 2606 16425 CONSTRAINT public embarcaciones embarcaciones_pkey marina_deportiva_app
+3322; 2606 16417 CONSTRAINT public libros libros_isbn_key marina_deportiva_app
+3324; 2606 16415 CONSTRAINT public libros libros_pkey marina_deportiva_app
+3320; 2606 16408 CONSTRAINT public schema_migrations schema_migrations_pkey marina_deportiva_app

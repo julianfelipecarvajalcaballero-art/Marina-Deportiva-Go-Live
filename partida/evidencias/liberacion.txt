@@ -1,0 +1,16 @@
+      version      |          aplicada_en          
+-------------------+-------------------------------
+ 001_libros        | 2026-12-02 17:41:04.419531+00
+ 002_embarcaciones | 2026-12-02 17:41:04.419531+00
+(2 rows)
+
+     nombre     | amarre |   servicio    
+----------------+--------+---------------
+ Brisa del Sur  | A-12   | Mantenimiento
+ Luna de Sal    | B-04   | Limpieza
+ Horizonte Azul | C-08   | Combustible
+ Faro Norte     | A-03   | Electricidad
+ Vela Clara     | D-11   | Agua
+ Marea Serena   | B-07   | Reparación
+(6 rows)
+

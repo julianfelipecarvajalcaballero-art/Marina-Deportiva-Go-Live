@@ -1,0 +1,7 @@
+.env
+.env.*
+!.env.example
+.reto/
+respaldos/
+*.dump
+__pycache__/
