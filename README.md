@@ -2,12 +2,11 @@
 
 Marina Deportiva fue el dominio que me asignaron para el reto de implantación. Tomé la embarcación como punto de partida: en la base de datos puedo consultar quién es su titular, en qué amarre está y qué servicio tiene asignado.
 
-Elegí trabajar con SDD para definir de antemano cómo comprobar cada misión. Por ejemplo, para dar por recuperada la marina después del incidente, la huella de los datos restaurados tenía que coincidir con la original. El verificador confirmó la coincidencia y registró un tiempo de recuperación de 10 segundos.
+En el simulacro final recuperé la base desde el respaldo. El verificador confirmó que la huella de los datos coincidía con la original y registró un tiempo de recuperación de 10 segundos.
 
 ## Entrega
 
 - [Informe oficial sellado](informe-marina-deportiva.md)
-- [Especificación SDD y criterios de aceptación](Especificacion-SDD.md)
 - [Bitácora](partida/bitacora.md), [procedimiento de guardia para errores 502](partida/runbook.md) y [evidencias por misión](partida/evidencias/)
 - [Paquete de evidencias descargable](Marina-Deportiva-evidencias.zip)
 
