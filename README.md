@@ -13,6 +13,10 @@ Elegí trabajar con SDD para definir de antemano cómo comprobar cada misión. P
 
 ## Implementación
 
+La aplicación 1.1.0 permite registrar embarcaciones y consultar sus titulares, amarres y servicios desde el navegador. El formulario y el listado usan la API de la marina y la tabla PostgreSQL `embarcaciones`. El amarre es único. La ruta `/api/health` comprueba que la aplicación puede leer esa tabla. [Interfaz](partida/web/) · [API](partida/api/main.py)
+
+El informe sellado corresponde al ejercicio original de despliegue y rollback a 1.0.0. Los 10 segundos son el RTO medido durante la recuperación automatizada con `scripts/recuperar.sh`, después de ensayar el respaldo. El tiempo de preparación y el ensayo ocurrieron antes de iniciar ese cronómetro.
+
 La carpeta `partida/` conserva la configuración final, la migración SQL, el marcador y la entrega 1.0.1 usada para practicar el rollback. En `scripts/` se conservan los scripts de la sesión. Usan las rutas de la copia local del curso y corresponden a fases concretas de la partida. El simulacro final vacía la base sintética antes de restaurarla.
 
 ## Comprobar el sello
