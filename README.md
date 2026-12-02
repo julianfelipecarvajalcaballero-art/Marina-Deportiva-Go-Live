@@ -1,8 +1,8 @@
 # Marina Deportiva · Operación Go-Live
 
-Entrega del reto final de implantación. La aplicación de referencia usa PostgreSQL y Caddy. La migración 002 incorpora seis embarcaciones sintéticas con su titular, amarre y servicio.
+Marina Deportiva fue el dominio que me asignaron para el reto de implantación. Tomé la embarcación como punto de partida: en la base de datos puedo consultar quién es su titular, en qué amarre está y qué servicio tiene asignado.
 
-**Resultado:** nueve misiones superadas, 1100 XP y un RTO oficial de 10 segundos. Tras el incidente, la huella de la base restaurada coincidió con la original.
+Elegí trabajar con SDD para definir de antemano cómo comprobar cada misión. Por ejemplo, para dar por recuperada la marina después del incidente, la huella de los datos restaurados tenía que coincidir con la original. El verificador confirmó la coincidencia y registró un tiempo de recuperación de 10 segundos.
 
 ## Entrega
 
